@@ -168,8 +168,8 @@ Beyond shipping products, I spend off-hours building automation, exploring AI to
 <td width="50%" valign="top">
 <img width="100%" src="images/projects/pms.png" alt="PMS" />
 <br/><b>PMS</b>
-<br/><sub>Project management system for teams — task tracking, roles, and operational workflows on a Django + modern frontend stack.</sub>
-<br/><br/><img src="https://img.shields.io/badge/domain-Project_Management-informational?style=flat&color=455A64&labelColor=1c1c1c" alt="domain" />
+<br/><sub>KM Technolabs Project Management Platform — plan, track, and deliver with team collaboration, real-time progress tracking, and secure client/project workflows.</sub>
+<br/><br/><img src="https://img.shields.io/badge/KM_Technolabs-Project_Management-informational?style=flat&color=1565C0&labelColor=1c1c1c" alt="domain" />
 <br/><img src="https://skillicons.dev/icons?i=django,python,react,postgresql" height="28" />
 </td>
 <td width="50%" valign="top">
