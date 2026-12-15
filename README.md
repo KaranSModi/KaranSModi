@@ -149,7 +149,7 @@ Beyond shipping products, I spend off-hours building automation, exploring AI to
 <table>
 <tr>
 <td width="50%" valign="top">
-<img width="100%" src="images/projects/onecase.jpg" alt="OneCase" />
+<img width="100%" src="images/projects/onecase.jpeg" alt="OneCase" />
 <br/><b>OneCase</b>
 <br/><sub>Full-stack Django platform with ETL data pipelines, AWS deployment (WAF, load balancing), Claude agents for PR review, LLM / Hume AI integrations, image-to-vector DB flows, webhooks and KYC.</sub>
 <br/><br/><img src="https://img.shields.io/badge/stack-Django_%7C_AWS_%7C_ETL_%7C_LLM-informational?style=flat&color=2E7D32&labelColor=1c1c1c" alt="stack" />
