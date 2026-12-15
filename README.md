@@ -173,11 +173,12 @@ Beyond shipping products, I spend off-hours building automation, exploring AI to
 <br/><img src="https://skillicons.dev/icons?i=django,python,react,postgresql" height="28" />
 </td>
 <td width="50%" valign="top">
-<img width="100%" src="images/projects/api-service-provider.png" alt="API-Service-Provider" />
-<br/><b>API-Service-Provider</b>
-<br/><sub>API service layer for integrating third-party tools, webhooks, and backend consumers — designed for reuse across products.</sub>
-<br/><br/><img src="https://img.shields.io/badge/domain-APIs_%26_Integrations-informational?style=flat&color=7E57C2&labelColor=1c1c1c" alt="domain" />
-<br/><img src="https://skillicons.dev/icons?i=django,python,nodejs,docker" height="28" />
+<img width="100%" src="images/projects/anpr-api.png" alt="Indian Vehicle ANPR API" />
+<br/><b>Indian Vehicle ANPR API</b>
+<br/><sub>Production-oriented, locally executable Python backend for detecting Indian vehicle registration plates from photographs, enhancing plate crops with OpenCV, recognizing single-line and two-line alphanumeric characters locally, normalizing and validating Indian registration formats, and exposing a clean FastAPI REST service. All inference runs 100% locally — no paid external AI APIs, cloud inference, or third-party data transmission.</sub>
+<br/><br/><img src="https://img.shields.io/badge/inference-100%25_local-informational?style=flat&color=2E7D32&labelColor=1c1c1c" alt="local" />
+<img src="https://img.shields.io/badge/domain-ANPR_%7C_Computer_Vision-informational?style=flat&color=1565C0&labelColor=1c1c1c" alt="domain" />
+<br/><img src="https://skillicons.dev/icons?i=python,fastapi,opencv,docker" height="28" />
 </td>
 </tr>
 </table>
