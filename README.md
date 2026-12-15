@@ -166,7 +166,7 @@ Beyond shipping products, I spend off-hours building automation, exploring AI to
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img width="100%" src="images/projects/pms.png" alt="PMS" />
+<img width="100%" src="images/projects/pms-cover.png" alt="PMS" />
 <br/><b>PMS</b>
 <br/><sub>KM Technolabs Project Management Platform — plan, track, and deliver with team collaboration, real-time progress tracking, and secure client/project workflows.</sub>
 <br/><br/><img src="https://img.shields.io/badge/KM_Technolabs-Project_Management-informational?style=flat&color=1565C0&labelColor=1c1c1c" alt="domain" />
