@@ -1,50 +1,289 @@
-<a href="#"><img width="100%" height="auto" src="https://i.imgur.com/iXuL1HG.png" height="175px"/></a>
+<img src="./banner.png" width="100%">
 
-<h1 align="center">Hi <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">, I'm Karan</h1>
-<h3 align="center">I'm a passionate Full Stack Developer from India.</h3>
-
-
-## 🙋‍♂️ About Me
-
-- 🔭 I’m currently working at **[OneCase](https://play.google.com/store/apps/details?id=com.onecase&hl=en_IN)**
-
-- 🌱 I’m currently learning **PyPhysics**
-
-- 👯 I’m looking to collaborate on **OpenSource Projects**
-
-- 📫 How to reach me **karansameermodi@gmail.com**
-
-- ⚡ Fun fact **I play games and go to the GYM very often.**
-
-## 🚀 Languages and Tools:
-
-<p align="left"> 
-    <a href="https://www.java.com" target="_blank"> <img src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png" style= "background-color:white;padding:20px;"/> </a>
-    <a href="https://reactjs.org/" target="_blank"><img src="https://img.icons8.com/ios/50/000000/django.png"/></a>
-    <a href="https://spring.io/projects/spring-boot" target="_blank"> <img src="https://img.icons8.com/color/48/000000/spring-logo.png"/> </a> 
-    <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://img.icons8.com/color/48/000000/javascript.png"/> </a> 
-    <a href="https://www.w3.org/html/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/html-5.png"/> </a> 
-    <a href="https://www.w3schools.com/css/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/css3.png"/> </a> 
-    <a href="https://getbootstrap.com" target="_blank"> <img src="https://img.icons8.com/color/48/000000/bootstrap.png"/> </a> 
-    <a href="https://www.python.org" target="_blank"> <img src="https://img.icons8.com/color/48/000000/python.png"/> </a> 
-    <a style="padding-right:8px;" href="https://nodejs.org" target="_blank"> <img src="https://img.icons8.com/color/48/000000/nodejs.png"/> </a> 
-    <a style="padding-right:8px;" href="https://www.mysql.com/" target="_blank"> <img src="https://img.icons8.com/fluent/50/000000/mysql-logo.png"/> </a>
-    <a href="https://www.mongodb.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="48" height="48"/> </a> 
-    <a href="https://firebase.google.com/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/firebase.png"/> </a> 
-    <a href="https://postman.com" target="_blank"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="45" height="45"/> </a>   
-    <a href="https://git-scm.com/" target="_blank"> <img src="https://img.icons8.com/color/48/000000/git.png"/> </a> 
-    <a href="https://www.jenkins.io" target="_blank"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="48" height="48"/> </a> 
-    <a href="https://redux.js.org" target="_blank"> <img src="https://img.icons8.com/color/48/000000/api-settings.png"/> </a>
-    <a href="https://expressjs.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a>
-<a href="https://www.docker.com/" target="_blank"><img src="https://blog.nashtechglobal.com/wp-content/uploads/2024/09/Docker.logo2_.png" alt="docker" width="40" height="40"/></a>
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=53B14F&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Karan+Modi;Software+Engineer;Full-Stack+Python+%E2%80%A2+Django+%E2%80%A2+DevOps" alt="Typing SVG" />
 </p>
 
-<!-- [![React Badge](https://img.shields.io/badge/-React-61DBFB?style=for-the-badge&labelColor=black&logo=react&logoColor=61DBFB)](#)  [![Javascript Badge](https://img.shields.io/badge/-Javascript-F0DB4F?style=for-the-badge&labelColor=black&logo=javascript&logoColor=F0DB4F)](#) [![Typescript Badge](https://img.shields.io/badge/-Typescript-007acc?style=for-the-badge&labelColor=black&logo=typescript&logoColor=007acc)](#) [![Nodejs Badge](https://img.shields.io/badge/-Nodejs-3C873A?style=for-the-badge&labelColor=black&logo=node.js&logoColor=3C873A)](#) [![GraphQL Badge](https://img.shields.io/badge/-GraphQl-e535ab?style=for-the-badge&labelColor=black&logo=node.js&logoColor=e535ab)](#) -->
-<br/>
-
-## Connect with me:
-<p align="left">
-
-<a href = "https://www.linkedin.com/in/karan-modi-57a46b20b/"><img src="https://img.icons8.com/fluent/48/000000/linkedin.png"/></a>
+![ ](https://komarev.com/ghpvc/?username=KaranSModi&color=blue)
+</a>
+<a href="https://github.com/KaranSModi?tab=followers"><img src="https://img.shields.io/github/followers/KaranSModi?label=Followers&style=social" alt="GitHub Badge"></a>
+<a href ="https://metrics.lecoq.io/insights/KaranSModi"><img src="https://img.shields.io/badge/-informational?&label=GitHub+Metrics&style=social"/></a>
 
 </p>
+
+```python
+Name = "Karan Modi"
+```
+
+### Languages & Tech Stack
+
+<table align="center">
+<tr><td align="right"><b>Languages</b></td><td><img src="https://skillicons.dev/icons?i=python,java,cpp,c,typescript,javascript,bash,kotlin" /></td></tr>
+<tr><td align="right"><b>Backend&nbsp;&&nbsp;APIs</b></td><td><img src="https://skillicons.dev/icons?i=spring,fastapi,django,nodejs,graphql" /><img height="48" src="https://cdn.simpleicons.org/socketdotio/B0B0B0" title="WebSocket" /><img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grpc/grpc-original.svg" title="gRPC" /></td></tr>
+<tr><td align="right"><b>Frontend</b></td><td><img src="https://skillicons.dev/icons?i=react,nextjs,html,css" /></td></tr>
+<tr><td align="right"><b>Data</b></td><td><img src="https://skillicons.dev/icons?i=postgresql,mysql,redis,elasticsearch,sqlite" /><img height="48" src="https://cdn.simpleicons.org/snowflake" title="Snowflake" /><img height="48" src="https://cdn.jsdelivr.net/gh/gilbarbara/logos/logos/aws-aurora.svg" title="AWS Aurora" /><img height="48" src="https://cdn.jsdelivr.net/gh/gilbarbara/logos/logos/chroma.svg" title="ChromaDB" /><img height="48" src="https://www.vectorlogo.zone/logos/amplitude/amplitude-icon.svg" title="Amplitude" /></td></tr>
+<tr><td align="right"><b>Cloud&nbsp;&&nbsp;Infra</b></td><td><img src="https://skillicons.dev/icons?i=aws,gcp,azure,kubernetes,docker,terraform,linux,kafka,nginx,redhat" /><img height="48" src="https://cdn.simpleicons.org/helm/3C50D6" title="Helm" /><img height="48" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/salesforce/salesforce-original.svg" title="Salesforce" /></td></tr>
+<tr><td align="right"><b>Hosting&nbsp;&&nbsp;deploy</b></td><td><img height="48" src="https://cdn.simpleicons.org/vercel/B0B0B0" title="Vercel" /><img height="48" src="https://cdn.simpleicons.org/netlify" title="Netlify" /><img height="48" src="https://cdn.simpleicons.org/cloudflare" title="Cloudflare" /><img height="48" src="https://cdn.jsdelivr.net/gh/gilbarbara/logos/logos/google-cloud-run.svg" title="Google Cloud Run" /><img height="48" src="https://cdn.simpleicons.org/firebase" title="Firebase Hosting" /><img height="48" src="https://cdn.simpleicons.org/render/46E3B7" title="Render" /><img height="48" src="https://cdn.simpleicons.org/railway/B0B0B0" title="Railway" /><img height="48" src="https://cdn.simpleicons.org/digitalocean" title="DigitalOcean" /><img height="48" src="https://cdn.simpleicons.org/githubpages/B0B0B0" title="GitHub Pages" /></td></tr>
+<tr><td align="right"><b>Observability&nbsp;&&nbsp;CI</b></td><td><img src="https://skillicons.dev/icons?i=prometheus,grafana,githubactions,jenkins" /><img height="48" src="https://cdn.simpleicons.org/opentelemetry/F5A800" title="OpenTelemetry" /><img height="48" src="https://cdn.simpleicons.org/kibana" title="Kibana (ELK)" /><img height="48" src="https://cdn.simpleicons.org/logstash" title="Logstash (ELK)" /></td></tr>
+<tr><td align="right"><b>AI&nbsp;&&nbsp;ML</b></td><td><img src="https://skillicons.dev/icons?i=pytorch,scikitlearn,opencv" /><img height="48" src="https://cdn.simpleicons.org/onnx" title="ONNX Runtime" /><img height="48" src="https://cdn.simpleicons.org/ultralytics/4A5FCF" title="YOLOv8" /><img height="48" src="https://cdn.simpleicons.org/mediapipe" title="MediaPipe" /><img height="30" src="https://xgboost.ai/images/logo/xgboost-logo-trimmed.png" title="XGBoost" /><img height="48" src="https://cdn.simpleicons.org/ollama/B0B0B0" title="Ollama" /><img height="48" src="https://cdn.simpleicons.org/langchain" title="LangChain" /><img height="48" src="https://cdn.simpleicons.org/huggingface" title="Hugging Face" /><img height="48" src="https://avatars.githubusercontent.com/u/149120496?s=120" title="Mastra" /></td></tr>
+<tr><td align="right"><b>Testing</b></td><td><img height="48" src="https://cdn.simpleicons.org/junit5" title="JUnit 5" /><img height="48" src="https://cdn.simpleicons.org/pytest" title="pytest" /><img height="48" src="https://avatars.githubusercontent.com/u/2054056?s=120" title="Mockito" /></td></tr>
+<tr><td align="right"><b>Tools</b></td><td><img src="https://skillicons.dev/icons?i=git,github,gitlab,postman,vscode,photoshop,illustrator" /><img height="48" src="https://cdn.simpleicons.org/dbeaver/B8916A" title="DBeaver" /></td></tr>
+<tr><td align="right"><b>Operating&nbsp;systems</b></td><td><img src="https://skillicons.dev/icons?i=linux,ubuntu,arch,kali,debian,mint,redhat,apple,windows" /></td></tr>
+<tr><td align="right"><b>Interests</b></td><td><img height="44" src="https://img.icons8.com/color/48/source-code.png" title="Coding" /><img height="44" src="https://img.icons8.com/color/48/lock-2.png" title="Cryptography" /><img height="44" src="https://img.icons8.com/color/48/puzzle.png" title="Problem solving" /><img height="44" src="https://img.icons8.com/color/48/adobe-photoshop--v1.png" title="Graphic editing" /><img height="44" src="https://img.icons8.com/color/48/camera.png" title="Photography" /><img height="44" src="https://img.icons8.com/color/48/system-task.png" title="Distro hopping" /></td></tr>
+</table>
+
+<div align=center>
+
+[![coding speed x 1000](/images/187495.gif)](https://github.com/KaranSModi)
+</div>
+
+## 💼 Experience
+
+| Role | Company | Duration |
+|---|---|---|
+| Full Stack Python-Django Developer, DevOps | OneCase | Apr 2024 – Feb 2026 |
+| Full Stack Python-Django Developer | Radix Analytics Pvt. Ltd. | Oct 2023 – Apr 2024 |
+| Full Stack Python-Django Developer | Trootech Business Solutions | Aug 2022 – Apr 2023 |
+| Python Instructor | Agile Academy | Nov 2021 – Jan 2022 |
+
+<details>
+<summary><b>OneCase — highlights</b></summary>
+
+- Architecture and backend development; built data-fetching ETL pipeline flows
+- Deployed projects on AWS; network setup including WAF and load balancing
+- Team lead for backend architecture; led backend developers and 2 frontend developers
+- Implemented Claude agents for automatic PR review and data ETL pipelines
+- Integrated LLM APIs, Hume AI (speech emotion detection), and image-to-vector DB for AI processing
+- Integrated webhooks and KYC flows with third-party tools
+
+</details>
+
+<details>
+<summary><b>Radix Analytics — highlights</b></summary>
+
+- Built POCs and prototypes for client FinTech ideas
+- Delivered frontend and backend for the product
+
+</details>
+
+<details>
+<summary><b>Trootech — highlights</b></summary>
+
+- ML model converting images to 2D vectors for neon-sign generation, shipped in a Django site
+- Full-stack banking system with Django, REST APIs, and Next.js
+- Data scraping project exporting website data to Excel
+- Deployed and hosted apps on Heroku, Linux servers, and GitHub
+
+</details>
+
+<details>
+<summary><b>Agile Academy — highlights</b></summary>
+
+- Taught Python and Django to college students
+
+</details>
+
+## 🐍 Contribution Snake
+
+<div align=center>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KaranSModi/KaranSModi/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KaranSModi/KaranSModi/output/github-contribution-grid-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/KaranSModi/KaranSModi/output/github-contribution-grid-snake.svg" />
+</picture>
+
+</div>
+
+## 💻 My workforce
+
+| Machine | Specs |
+|---|---|
+| **Desktop** | ![](https://img.shields.io/badge/Windows-11_Pro-informational?style=flat&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTAgMy40IDkuOCAydjkuNUgwem0xMSAxMC43VjIgLjVMMjQgMHYxMS41SDExek0wIDEyLjZoOS44VjIyTDAgMjAuN3ptMTEgMGgxM1YyNGwtMTMtMS44eiIvPjwvc3ZnPg%3D%3D&logoColor=white&color=0083DC) ![](https://img.shields.io/badge/Intel-Core_Ultra_9-informational?style=flat&logo=intel&logoColor=white&color=0071C5) ![](https://img.shields.io/badge/RAM-64_GB_DDR5-informational?style=flat&color=4B0082) ![](https://img.shields.io/badge/NVIDIA-RTX_5090-informational?style=flat&logo=nvidia&logoColor=white&color=76bc00) |
+| **MacBook Pro M4 Max** | ![](https://img.shields.io/badge/Apple-M4_Max-informational?style=flat&logo=apple&logoColor=white&color=A2AAAD) ![](https://img.shields.io/badge/RAM-128_GB-informational?style=flat&color=4B0082) |
+| **Mac Mini M4** | ![](https://img.shields.io/badge/Apple-M4-informational?style=flat&logo=apple&logoColor=white&color=A2AAAD) ![](https://img.shields.io/badge/RAM-16_GB-informational?style=flat&color=4B0082) |
+| **MacBook Air M2** | ![](https://img.shields.io/badge/Apple-M2-informational?style=flat&logo=apple&logoColor=white&color=A2AAAD) ![](https://img.shields.io/badge/RAM-8_GB-informational?style=flat&color=4B0082) |
+
+## 📜 Certifications
+
+<div align=center>
+
+![](https://img.shields.io/badge/Anthropic-Claude_101-informational?style=flat&logo=anthropic&logoColor=white&color=D97757)
+![](https://img.shields.io/badge/CompTIA-Hardware_%26_Networking_Troubleshooter-informational?style=flat&logo=comptia&logoColor=white&color=C61618)
+![](https://img.shields.io/badge/Jetking-Hardware_%26_Software_Engineer-informational?style=flat&logoColor=white&color=0B5FFF)
+
+</div>
+
+## 🏆 Achievements & Community
+
+<div align=center>
+
+![](https://img.shields.io/badge/Team_Lead-Backend_%26_Frontend-informational?style=flat&color=2E7D32)
+![](https://img.shields.io/badge/OneCase-ETL_%7C_AWS_%7C_LLM_Integrations-informational?style=flat&color=1565C0)
+![](https://img.shields.io/badge/Instructor-Python_%26_Django-informational?style=flat&color=6A1B9A)
+![](https://img.shields.io/badge/FinTech-POCs_%26_Product_Builds-informational?style=flat&color=00897B)
+
+</div>
+
+**Community roles:**
+- **Python Instructor** at Agile Academy: taught Python and Django to college students
+- Open to mentoring and collaborating on open-source and FinTech / DevOps projects
+
+## 📸 Hobbies
+
+<div align=center>
+
+![](https://img.shields.io/badge/Coding-Side_projects_%26_automation-informational?style=flat&logo=github&logoColor=white&color=24292F)
+![](https://img.shields.io/badge/Gaming-Competitive_%26_casual-informational?style=flat&logo=steam&logoColor=white&color=1B2838)
+![](https://img.shields.io/badge/Fitness-Gym_regular-informational?style=flat&color=E53935)
+![](https://img.shields.io/badge/Learning-AI_%7C_Cloud_%7C_DevOps-informational?style=flat&color=6A4C93)
+
+</div>
+
+Beyond shipping products, I spend off-hours building automation, exploring AI tooling, gaming, and staying consistent at the gym.
+
+## 🚀 Projects
+
+### 🌍 Featured
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img width="100%" src="images/projects/onecase.jpg" alt="OneCase" />
+<br/><b>OneCase</b>
+<br/><sub>Full-stack Django platform with ETL data pipelines, AWS deployment (WAF, load balancing), Claude agents for PR review, LLM / Hume AI integrations, image-to-vector DB flows, webhooks and KYC.</sub>
+<br/><br/><img src="https://img.shields.io/badge/stack-Django_%7C_AWS_%7C_ETL_%7C_LLM-informational?style=flat&color=2E7D32&labelColor=1c1c1c" alt="stack" />
+<img src="https://img.shields.io/badge/role-Team_Lead-informational?style=flat&color=1565C0&labelColor=1c1c1c" alt="role" />
+<br/><img src="https://skillicons.dev/icons?i=django,python,aws,docker,postgresql" height="28" />
+</td>
+<td width="50%" valign="top">
+<img width="100%" src="images/projects/clinicsense.png" alt="ClinicSense" />
+<br/><b>ClinicSense</b>
+<br/><sub>Clinic / healthcare workflow product built with a Python-Django full-stack approach — APIs, operational dashboards, and deployment-ready services.</sub>
+<br/><br/><img src="https://img.shields.io/badge/domain-Healthcare-informational?style=flat&color=00897B&labelColor=1c1c1c" alt="domain" />
+<br/><img src="https://skillicons.dev/icons?i=django,python,react,postgresql" height="28" />
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img width="100%" src="images/projects/pms.png" alt="PMS" />
+<br/><b>PMS</b>
+<br/><sub>Project management system for teams — task tracking, roles, and operational workflows on a Django + modern frontend stack.</sub>
+<br/><br/><img src="https://img.shields.io/badge/domain-Project_Management-informational?style=flat&color=455A64&labelColor=1c1c1c" alt="domain" />
+<br/><img src="https://skillicons.dev/icons?i=django,python,react,postgresql" height="28" />
+</td>
+<td width="50%" valign="top">
+<img width="100%" src="images/projects/api-service-provider.png" alt="API-Service-Provider" />
+<br/><b>API-Service-Provider</b>
+<br/><sub>API service layer for integrating third-party tools, webhooks, and backend consumers — designed for reuse across products.</sub>
+<br/><br/><img src="https://img.shields.io/badge/domain-APIs_%26_Integrations-informational?style=flat&color=7E57C2&labelColor=1c1c1c" alt="domain" />
+<br/><img src="https://skillicons.dev/icons?i=django,python,nodejs,docker" height="28" />
+</td>
+</tr>
+</table>
+
+### 🔒 Private / proprietary
+
+> Built under employer or client engagements, so the source isn't publicly hosted. [Request access or a walkthrough](mailto:karansameermodi@gmail.com)
+
+## ✍️ Latest blog posts
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<br/><b>Coming soon</b>
+<br/><sub>Writing on Django, ETL pipelines, AWS deployments, and AI integrations.</sub>
+</td>
+<td width="33%" valign="top">
+<br/><b>Coming soon</b>
+<br/><sub>Notes from shipping FinTech and DevOps systems in production.</sub>
+</td>
+<td width="33%" valign="top">
+<br/><b>Coming soon</b>
+<br/><sub>Practical guides on Claude agents, webhooks, and KYC flows.</sub>
+</td>
+</tr>
+</table>
+
+<div align=center>
+</div>
+
+### Connect with me:
+
+<div align=center>
+
+<a href="https://www.linkedin.com/in/karan-modi-57a46b20b/" title="LinkedIn"><img width="48" height="48" src="https://img.icons8.com/fluent/48/000000/linkedin.png" alt="LinkedIn" /></a> &nbsp;
+<a href="mailto:karansameermodi@gmail.com" title="Email"><img width="48" height="48" src="https://img.icons8.com/fluent/48/000000/gmail.png" alt="Email" /></a> &nbsp;
+<a href="https://github.com/KaranSModi" title="GitHub"><img width="48" height="48" src="https://img.icons8.com/fluent/48/000000/github.png" alt="GitHub" /></a>
+
+  </div>
+
+## 💻 My explored OS's :)
+
+![](https://img.shields.io/badge/macOS-15_Sequoia-informational?style=flat&logo=apple&logoColor=white&color=A2AAAD)
+![](https://img.shields.io/badge/macOS-26_Tahoe-informational?style=flat&logo=apple&logoColor=white&color=A2AAAD)
+![](https://img.shields.io/badge/macOS-27_Golden_Gate-informational?style=flat&logo=apple&logoColor=white&color=A2AAAD)
+![](https://img.shields.io/badge/Windows-10,_8.1,_7,_XP-informational?style=flat&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTAgMy40IDkuOCAydjkuNUgwem0xMSAxMC43VjIgLjVMMjQgMHYxMS41SDExek0wIDEyLjZoOS44VjIyTDAgMjAuN3ptMTEgMGgxM1YyNGwtMTMtMS44eiIvPjwvc3ZnPg%3D%3D&logoColor=white&color=0083DC)
+![](https://img.shields.io/badge/Gentoo-OS-informational?style=flat&logo=Gentoo&logoColor=white&color=0F94D2)
+![](https://img.shields.io/badge/Fedora-37-informational?style=flat&logo=Fedora&logoColor=white&color=51A2DA)
+![](https://img.shields.io/badge/Ubuntu-22.10,_22.04_LTS,_20.04_LTS-informational?style=flat&logo=Ubuntu&logoColor=white&color=E95420)
+![](https://img.shields.io/badge/Zorin_OS-16.2_Core-informational?style=flat&logo=Zorin&logoColor=white&color=15A6F0)
+![](https://img.shields.io/badge/Arch_Linux-2023.03.01-informational?style=flat&logo=ArchLinux&logoColor=white&color=0F94D2)
+![](https://img.shields.io/badge/Kali_Linux-2022.1-informational?style=flat&logo=KaliLinux&logoColor=white&color=517E98)
+![](https://img.shields.io/badge/Manjaro-22.0.5-informational?style=flat&logo=Manjaro&logoColor=white&color=35BFA4)
+![](https://img.shields.io/badge/Gentoo-OS-informational?style=flat&logo=Gnome&logoColor=white&color=0F94D2)
+![](https://img.shields.io/badge/Ubuntu_Unity-22.04.1-informational?style=flat&logo=Unity&logoColor=white&color=9005D5)
+
+### LeetCode Stats :
+
+<div align="center">
+
+<a href="https://leetcode.com/u/KaranSModi/"><img src="https://leetcard.jacoblin.cool/KaranSModi?ext=contest" alt="LeetCode stats" /></a>
+
+</div>
+
+### 📦 Dependency licenses
+
+<div align=center>
+<img width="49%" src="./licenses.svg" alt="Repository licenses" />
+</div>
+
+### Statistics :
+
+<div align=center>
+<img width="100%" src="./stats.svg" alt="GitHub statistics" />
+</div>
+
+<div align="center">
+   <a href="https://github.com/KaranSModi">
+ 
+   <img src="https://github-readme-stats.vercel.app/api?username=KaranSModi&show_icons=true&rank_icon=github&theme=highcontrast&card_width=320" width=49% height=100%/>
+   </a>
+   <a href="https://github.com/KaranSModi">
+   <img src="https://github-readme-streak-stats.herokuapp.com?user=KaranSModi&theme=highcontrast&date_format=M%20j%5B%2C%20Y%5D" alt="KaranSModi" width=49% height=100%/>
+   <br/>
+   </a>
+</div>
+ 
+<div align=center> 
+<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=KaranSModi&langs_count=15&show_icons=true&theme=highcontrast&locale=en&layout=compact" alt="KaranSModi" /></p>
+</div>
+
+<div align=center>
+   <a href="https://github.com/KaranSModi" target="_blank">
+   <img align=center width=100% src="profile-3d-contrib/profile-night-rainbow.svg" />
+   </a>
+</div> 
+<div align=center>
+   <a href="https://github.com/KaranSModi">
+   
+</div>
+
+<div align=center>            
+   <a href="https://github.com/KaranSModi">
+   <img width=100% height=100% align="center" alt="Coding" src="https://readme-typing-svg.herokuapp.com?font=Sora&color=e3d20c&center=true&vCenter=true&width=450%&lines=Shoutout+to+my+followers+!!!" />
+   <img width=100% height=100% align="center" alt="Followers" src="./followers.svg" />
+   </a>
+</div>
+
+[![trophy](https://github-profile-trophy.vercel.app/?username=KaranSModi&theme=juicyfresh)](https://github.com/ryo-ma/github-profile-trophy)
