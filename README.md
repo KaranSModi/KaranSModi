@@ -1,5 +1,3 @@
-<img src="./banner.png" width="100%">
-
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=26&pause=1000&color=53B14F&center=true&vCenter=true&width=720&lines=Hi%2C+I'm+Karan+Modi;Full-Stack+Engineer;TypeScript+%E2%80%A2+React+%E2%80%A2+Next.js+%E2%80%A2+NestJS;Python+%E2%80%A2+Django+%E2%80%A2+PostgreSQL+%E2%80%A2+AWS" alt="Typing SVG" />
 </p>
